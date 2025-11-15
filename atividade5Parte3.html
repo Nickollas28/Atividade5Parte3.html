@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>UF para Estado</title>
+</head>
+<body>
+
+<script>
+    let uf = prompt("Digite sua UF (somente do Sudeste):");
+
+    switch (uf) {
+        case "SP":
+        case "sp":
+            alert("São Paulo");
+            break;
+
+        case "RJ":
+        case "rj":
+            alert("Rio de Janeiro");
+            break;
+
+        case "MG":
+        case "mg":
+            alert("Minas Gerais");
+            break;
+
+        case "ES":
+        case "es":
+            alert("Espírito Santo");
+            break;
+
+        default:
+            alert("UF não pertence à região Sudeste.");
+    }
+</script>
+
+</body>
+</html>
